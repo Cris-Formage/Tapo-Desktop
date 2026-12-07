@@ -1,3 +1,5 @@
+The app is already pre-built (TapoDesktop-Setup-1.4.0), the rest of the files are there for those who want to clone the repo and modify to your heart's content.
+
 TAPO DESKTOP - SELF-CONTAINED INSTALLER
 =======================================
 
